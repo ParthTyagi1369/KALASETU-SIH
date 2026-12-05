@@ -1,0 +1,33 @@
+{
+  "name": "kalasetu-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KALASETU backend — voice-first artisan marketplace API",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env --watch src/index.ts",
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/index.ts",
+    "seed": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/db/seed.ts",
+    "reset": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/db/seed.ts --force",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.13.3",
+    "typescript": "~6.0.2"
+  }
+}
